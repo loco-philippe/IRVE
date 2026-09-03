@@ -77,34 +77,54 @@
   - extension de l'analyse de saturation Vinci ?
   - autres ?
 
-## Bilan d'activité Juillet
+## Activité
 
-Attente contractualisation pour l'activité d'avril à juillet (16 + 12 + 15 + 18 j).
+### Points notables liés à l'activité
 
-### Orientations aout (prévu 11 jours)
+- Attente contractualisation pour l'activité d'avril à aout (16 + 12 + 15 + 18 + 10 j)
+- Arrêt Métabase 50% du temps (impact validations opérateur, volumes Carbure, tests fonctionnels)
+- Attente signature convention DGEC-DGITM pour les travaux DMR
+
+### Orientations septembre (prévu 16 jours)
 
 - opérateurs
-  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Car2plug, Chargepoly, Modulo)
-  - activité récurrente de suivi des opérateurs et des incidents
+  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Modulo)
+    - activité récurrente de suivi des opérateurs et des incidents
 - indicateurs
-  - calcul de l'indicateur de fiabilité des statuts
-  - mise à niveau des indicateurs dynamiques (prise en compte des decommission et des doublons de sessions)
+  - intégration de l'indicateur de fiabilité des statuts
+  - mise à niveau des indicateurs dynamiques (prise en compte des décommissions, des doublons de sessions et du délai de 15/21 jours)
 - CarbuRe
   - activation d'un envoi mensuel des volumes Qualicharge (déploiement Prefect)
   - validation des volumes aménageurs
   - analyse des écarts de volumes (identfiés : Q1 2026 IZIVIA, Q1 2026 SHELL, Q2 2026 ENGIE)
 - tarifs
-  - obtention des tarifs pour chaque pdc auprès des opérateurs principaux manquant (Engie, Allego/EVcars, Powerdot)
-  - intégration des tarifs dans les indicateurs qualité et dans le processus d'onboarding
+  - intégration des tarifs dans les indicateurs qualité
   - mise en production des API tarifs (ajout de la documentation et processus de validation opérateur)
 - modèle de données européen AFIR
   - Formalisation pour Qualicharge de l'évolution du schéma (V3)
 - niveau de service DMR (saturation)
+  - retour d'expérience sur l'été 2026
   - consolidation des données statiques (aires et liens aires-stations)
   - mise en oeuvre de la phase 2 (calcul des indicateurs DMR)
   - réflexion avec les concessionnaires sur le processus de consolidation des indicateurs (à confirmer ?)
 
-### Réalisé juillet (18 jours)
+### Activités août (10 jours)
+
+- onboarding des opérateurs
+  - validation de flux d'opérateurs : (Eranovun (PlaceToPlug), ChargePoly)
+  - activité récurrente de suivi des opérateurs et des incidents (pas d'incident opérateur majeur pour Août)
+- indicateurs
+  - calcul de l'indicateur de fiabilité des statuts (PR à valider)
+- CarbuRe
+  - validation des volumes aménageurs (SoWatt, E-Totem)
+- tarifs
+  - obtention des tarifs pour chaque pdc auprès des opérateurs principaux (tarifs obtenus pour 62 % des pdc à fin août)
+  - intégration des tarifs dans les indicateurs qualité et dans le processus d'onboarding
+  - validation des premiers opérateurs (Electra et Ionity)
+- niveau de service DMR (saturation)
+  - calcul de la pleine utilisation (PR à valider)
+
+### Activités juillet (18 jours)
 
 - onboarding des opérateurs
   - validation de flux d'opérateurs : (EVcars (via Allego) : EVC, SoWatt (via Monta), Citeos : FRS54 + FRHPB, EVzen (smeg) : FRABA + FRS13)
