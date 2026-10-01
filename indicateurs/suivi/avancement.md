@@ -85,28 +85,50 @@
 - Arrêt Métabase 50% du temps (impact validations opérateur, volumes Carbure, tests fonctionnels)
 - Attente signature convention DGEC-DGITM pour les travaux DMR
 
-### Orientations septembre (prévu 16 jours)
+### Orientations octobre (prévu 15 jours)
 
 - opérateurs
-  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Modulo)
-    - activité récurrente de suivi des opérateurs et des incidents
+  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (AVIA, 50five, Autorecharge/transport vallée, Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Modulo, )
+  - activité récurrente de suivi des opérateurs et des incidents
+  - amélioration décommission (cf bug)
 - indicateurs
-  - intégration de l'indicateur de fiabilité des statuts
   - mise à niveau des indicateurs dynamiques (prise en compte des décommissions, des doublons de sessions et du délai de 15/21 jours)
 - CarbuRe
   - activation d'un envoi mensuel des volumes Qualicharge (déploiement Prefect)
   - validation des volumes aménageurs
-  - analyse des écarts de volumes (identfiés : Q1 2026 IZIVIA, Q1 2026 SHELL, Q2 2026 ENGIE)
+  - analyse des écarts de volumes (identfiés : Q3 Sowatt)
 - tarifs
-  - intégration des tarifs dans les indicateurs qualité
-  - mise en production des API tarifs (ajout de la documentation et processus de validation opérateur)
+  - déploiement des API aux opérateurs
 - modèle de données européen AFIR
   - Formalisation pour Qualicharge de l'évolution du schéma (V3)
+- visualiseur
+  - intégration des pdc hors Qualicharge
+  - extension V2 (à préciser)
 - niveau de service DMR (saturation)
   - retour d'expérience sur l'été 2026
   - consolidation des données statiques (aires et liens aires-stations)
   - mise en oeuvre de la phase 2 (calcul des indicateurs DMR)
   - réflexion avec les concessionnaires sur le processus de consolidation des indicateurs (à confirmer ?)
+
+### Activités septembre (16 jours)
+
+- opérateurs
+  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (EVzen : FRWIZ)
+  - activité récurrente de suivi des opérateurs et des incidents
+- indicateurs
+  - intégration de l'indicateur de fiabilité des statuts
+- CarbuRe
+  - validation des volumes aménageurs
+  - analyse des écarts de volumes (Q1 Q2 IZIVIA, Q2 Sowatt, Q2 ENGIE)
+- tarifs
+  - intégration des tarifs dans les indicateurs qualité
+  - mise en production des API tarifs (ajout de la documentation et processus de validation opérateur)
+- modèle de données européen AFIR
+  - validation du nouveau schéma IRVE (V3)
+  - analyse du dédoublonnage
+- niveau de service DMR (saturation)
+  - consolidation des données statiques (aires et liens aires-stations)
+  - mise en production du calcul de pleine utilisation
 
 ### Activités août (10 jours)
 
