@@ -1,0 +1,19 @@
+[
+    {
+        "country_code":"FR",
+        "party_id":"IEN",
+        "id":"TARIFF_IECHARGE",
+        "elements":[
+            {
+                "price_components":[
+                    {
+                        "type":"ENERGY",
+                        "price":0.2083,
+                        "step_size":1
+                    }
+                ]
+            }
+        ],
+        "last_updated":"2026-07-01T14:41:00Z"
+    }
+]

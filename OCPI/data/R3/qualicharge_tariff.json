@@ -1,0 +1,19 @@
+[
+    {
+        "country_code":"FR",
+        "party_id":"R3M",
+        "id":"TARIFF_R3_DC",
+        "elements":[
+            {
+                "price_components":[
+                    {
+                        "type":"ENERGY",
+                        "price":0.46,
+                        "step_size":1
+                    }
+                ]
+            }
+        ],
+        "last_updated":"2026-06-24T14:41:00Z"
+    }
+]

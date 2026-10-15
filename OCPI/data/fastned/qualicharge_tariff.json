@@ -1,0 +1,19 @@
+[
+    {
+        "country_code":"FR",
+        "party_id":"FAS",
+        "id":"tarif_unique_1",
+        "elements":[
+            {
+                "price_components":[
+                    {
+                        "type":"ENERGY",
+                        "price":0.5083,
+                        "step_size":1
+                    }
+                ]
+            }
+        ],
+        "last_updated":"2024-06-01T12:00:00Z"
+    }
+]

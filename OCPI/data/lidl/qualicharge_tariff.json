@@ -1,0 +1,19 @@
+[
+    {
+        "country_code":"FR",
+        "party_id":"LDL",
+        "id":"TARIFF_LIDL_PLUS_DC",
+        "elements":[
+            {
+                "price_components":[
+                    {
+                        "type":"ENERGY",
+                        "price":0.325,
+                        "step_size":1
+                    }
+                ]
+            }
+        ],
+        "last_updated":"2026-04-22T14:41:00Z"
+    }
+]
