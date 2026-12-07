@@ -81,22 +81,21 @@
 
 ### Points notables liés à l'activité
 
-- Attente contractualisation pour l'activité d'avril à aout (16 + 12 + 15 + 18 + 10 j)
-- Arrêt Métabase 50% du temps (impact validations opérateur, volumes Carbure, tests fonctionnels)
-- Attente signature convention DGEC-DGITM pour les travaux DMR
+- Attente contractualisation pour l'activité d'aout à octobre (10 + 16 + 15 j)
+- Signature convention DGEC-DGITM pour les travaux DMR
 
-### Orientations octobre (prévu 15 jours)
+### Orientations décembre (prévu 10 jours)
 
 - opérateurs
-  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (AVIA, 50five, Autorecharge/transport vallée, Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Modulo, )
+  - validation de flux d'opérateurs : nouvelles unités + nouveaux opérateurs (50five, Autorecharge/Wheeltainer, Wewise, Partage ma borne, OZECAR, Indelec, Watt Up, electric 55, FRC2A, Modulo)
   - activité récurrente de suivi des opérateurs et des incidents
   - amélioration décommission (cf bug)
 - indicateurs
-  - mise à niveau des indicateurs dynamiques (prise en compte des décommissions, des doublons de sessions et du délai de 15/21 jours)
+  - mise à niveau des indicateurs dynamiques (prise en compte des décommissions, des doublons de sessions)
 - CarbuRe
   - activation d'un envoi mensuel des volumes Qualicharge (déploiement Prefect)
   - validation des volumes aménageurs
-  - analyse des écarts de volumes (identfiés : Q3 Sowatt)
+  - analyse des écarts de volumes (identifiés : Q3 E-Totem)
 - tarifs
   - déploiement des API aux opérateurs
 - modèle de données européen AFIR
@@ -109,6 +108,44 @@
   - consolidation des données statiques (aires et liens aires-stations)
   - mise en oeuvre de la phase 2 (calcul des indicateurs DMR)
   - réflexion avec les concessionnaires sur le processus de consolidation des indicateurs (à confirmer ?)
+
+### Activités novembre (16 jours)
+
+- opérateurs
+  - validation de flux d'opérateurs : 8 accords passés (Autorecharge (1 unité), ChargePoly (3 unités), Bouygues (10 unités), Modulo (9 unités), Yusco (Le Plein), Spie (1 unité))
+  - activité récurrente de suivi des opérateurs et des incidents
+  - résolution (temporaire ?) du pb de décommission
+- indicateurs
+  - ajout des indicateurs dynamiques de qualité des données et d'usage des stations
+- CarbuRe
+  - validation des volumes aménageurs
+  - analyse des écarts de volumes (Q1 - Q3 Bump)
+- tarifs
+  - déploiement des API aux opérateurs (Geeve, Ionity, E-Totem, Yusco, SoWatt, Driveo, Bump, Engie, Fastned, Milence, R3, Plenitude)
+- visualiseur
+  - test des pdc hors Qualicharge
+- niveau de service DMR (saturation)
+  - ajout des stations proches du réseau
+  - préparation du fond de concours
+  - complément des indicateurs DMR
+
+### Activités octobre (15 jours)
+
+- opérateurs
+  - validation de flux d'opérateurs : nouvelles unités (FRAU7) + nouveaux opérateurs (AVIA)
+  - activité récurrente de suivi des opérateurs et des incidents
+- indicateurs
+  - mise à niveau des indicateurs dynamiques (prise en compte du délai de 15/21 jours)
+  - amélioration du calcul de la pleine utilisation
+- CarbuRe
+  - validation des volumes aménageurs
+  - analyse des écarts de volumes (Q2 Total)
+- tarifs
+  - déploiement des API aux opérateurs (Tesla, Lidl, BP, Powerdot)
+- visualiseur
+  - extraction des pdc hors Qualicharge
+- niveau de service DMR (saturation)
+  - calcul des premiers indicateurs DMR
 
 ### Activités septembre (16 jours)
 
